@@ -86,6 +86,14 @@
     {
       "id": "mx0nafy3174yy2",
       "text": "Verify the full build and test suite completes within the ten-minute budget (Practice: Ten-Minute Build). _(`mvn verify` 5m07s plus Jest about 52 s on WSL.)_"
+    },
+    {
+      "id": "mx0q2gx99lw733",
+      "text": "Turn the Sync dialog into a modal above the builder, as in the spike: header, body scrolling inside the modal, footer with status and actions, closed by a click outside it when not busy (ADR-0007). _(`SyncDialog` with the `sync-modal` styles.)_"
+    },
+    {
+      "id": "mx0q2gx93hjhy0",
+      "text": "Write acceptance tests for the modal: comparing and syncing states, the header line, the footer status, the truncated warning, the details section, closing disabled while busy, and the spinner (Principle: UI/Front end Tests pay only for what they assert). _(`sync-modal.acceptance.test.tsx`.)_"
     }
   ]
 }
