@@ -20,7 +20,7 @@ As a team member, I want what was pushed to the branch of the story or enabler I
 - [ ] **Given** a file that belonged to the document (for example `diagrams/class.mmd`) was deleted on the branch, **Then** it is deleted here too and the Diagrams button no longer shows it. _(Not done: the app stores no diagram files yet, so there is nothing to delete here.)_
 - [X] **Given** the story lives in a different theme folder on the branch, **Then** it moves to that theme in the tree here.
 - [X] **Given** the replace succeeded, **Then** a notice below the header reads "Updated from story-003 and saved." and lists the affected files, for example "story.md, diagrams/sequence.mmd".
-- [ ] **Given** the user had unsaved edits in the text when the replace happened, **Then** those edits are overwritten and the notice adds "Your unsaved changes were replaced." _(Not done: the panel is read-only; there is no text editor that can hold unsaved edits yet.)_
+- [X] **Given** the user had unsaved edits in the text when the replace happened, **Then** those edits are overwritten and the notice adds "Your unsaved changes were replaced." _(Done once the text could be edited in the panel: `edit-document-text.acceptance.test.tsx`.)_
 - [ ] **Given** a diagram or UI-example dialog was open when the replace happened, **Then** the dialog closes and the notice names it. _(Not done: no diagram or UI-example dialog exists yet.)_
 - [X] **Given** the page is reloaded after a replace, **Then** the new version is shown: it was saved in the database before the reload.
 
