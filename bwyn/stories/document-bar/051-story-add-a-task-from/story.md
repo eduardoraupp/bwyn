@@ -37,7 +37,7 @@ As a team member, I want to add a task to an open story from its bar, and to edi
 
 - [X] **Given** the user added, edited or removed a task, **Then** the story's tasks are stored in the project's database at once, without pressing Save, and no request is made to GitHub.
 - [X] **Given** the user added a task, **When** the page is reloaded or the story is closed and opened again, **Then** the task is there, with the same text and in the same order.
-- [ ] **Given** the text of the story has unsaved changes, **When** the user adds a task, **Then** the task is stored and the text keeps its unsaved changes; Save still stores the text. _(Not done: the panel is read-only, so there is no text editor that can hold unsaved changes yet. Tasks are kept apart from the text, so the future editor's Save is unaffected.)_
+- [X] **Given** the text of the story has unsaved changes, **When** the user adds a task, **Then** the task is stored and the text keeps its unsaved changes; Save still stores the text. _(Done once the text could be edited in the panel: `edit-document-text.acceptance.test.tsx`.)_
 - [X] **Given** the user added, edited or removed a task, **Then** the Markdown text of the story is unchanged.
 - [X] **Given** the story's tasks differ from what was last synced, **Then** the Sync button has its dot and the hint "Saved here, not on GitHub yet. Sync to push it.".
 
