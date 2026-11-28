@@ -55,7 +55,7 @@ As a team member, I want to generate a sequence or a class diagram of an open st
 
 - [X] **Given** the user added, replaced, or removed a diagram, **Then** the story's diagrams are stored in the project's database immediately, without pressing Save, and no request is made to GitHub.
 - [X] **Given** the user added a diagram, **When** the page is reloaded or the story is closed and opened again, **Then** its button is in the story and it opens with the same source.
-- [ ] **Given** the text of the story has unsaved changes, **When** the user adds a diagram, **Then** the diagram is stored and the text keeps its unsaved changes. _(Not done: the panel is read-only, so there is no text editor that can hold unsaved changes yet. The request carries the text shown in the panel, and diagrams are stored apart from the text.)_
+- [X] **Given** the text of the story has unsaved changes, **When** the user adds a diagram, **Then** the diagram is stored and the text keeps its unsaved changes. _(Done once the text could be edited in the panel; the request carries the unsaved text: `edit-document-text.acceptance.test.tsx`.)_
 - [X] **Given** the user added, replaced, or removed a diagram, **Then** the Markdown text of the story is unchanged.
 - [X] **Given** the user deletes the story, **Then** its diagrams are deleted with it and the confirmation says so ("together with its diagrams").
 
